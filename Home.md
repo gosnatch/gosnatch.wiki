@@ -4,7 +4,7 @@
 * Fast Search
 * Newznab Provider support
 * support for custom RSS Feeds
-* nzbget like PP-Scripts
+* nzbget like [PostProcessing Scripts](https://github.com/gosnatch/gosnatch/wiki/PostProcessing-Scripts)
 * Multilanguage Release Support
 * Quality Profiles
 * Required/Ignored/Prefered Words (per Quality)
