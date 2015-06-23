@@ -8,3 +8,11 @@
 * Multilanguage Release Support
 * Quality Profiles
 * Required/Ignored/Prefered Words (per Quality)
+
+## Directorys
+
+AppData is stored in those locations:
+
+Windows:
+OSX: ~/.gosnatch
+Linux: ~/.gosnatch
